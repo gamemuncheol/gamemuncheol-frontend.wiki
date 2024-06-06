@@ -1,0 +1,1 @@
+[피그마 링크](https://www.figma.com/design/7f6gpiV6nM46Dlmtyd7lTD/%EB%A1%A4%EB%AC%B8%EC%B2%A0_%EB%AA%A8%EB%B0%94%EC%9D%BC?node-id=172-382&t=4LuS0qM1X5aeuZ7s-1)
